@@ -1,0 +1,87 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0a0e1a;
+  --foreground: #e2e8f0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.card {
+  background: #111827;
+  border: 1px solid #1f2937;
+  border-radius: 12px;
+  padding: 1.25rem;
+}
+
+.card-green { border-left: 3px solid #10b981; }
+.card-red   { border-left: 3px solid #ef4444; }
+.card-blue  { border-left: 3px solid #3b82f6; }
+.card-yellow{ border-left: 3px solid #f59e0b; }
+
+.btn-primary {
+  background: linear-gradient(135deg, #3b82f6, #6366f1);
+  color: white;
+  padding: 0.5rem 1.25rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  border: none;
+  transition: opacity 0.2s;
+}
+.btn-primary:hover { opacity: 0.9; }
+
+.btn-success {
+  background: #10b981; color: white; padding: 0.5rem 1.25rem;
+  border-radius: 8px; font-weight: 600; cursor: pointer; border: none;
+}
+.btn-danger {
+  background: #ef4444; color: white; padding: 0.5rem 1.25rem;
+  border-radius: 8px; font-weight: 600; cursor: pointer; border: none;
+}
+
+.input-field {
+  background: #1f2937; border: 1px solid #374151; border-radius: 8px;
+  padding: 0.5rem 0.75rem; color: #e2e8f0; width: 100%; outline: none;
+}
+.input-field:focus { border-color: #3b82f6; }
+
+.tag-green  { background:#064e3b; color:#6ee7b7; padding:2px 8px; border-radius:9999px; font-size:0.75rem; font-weight:600; }
+.tag-red    { background:#7f1d1d; color:#fca5a5; padding:2px 8px; border-radius:9999px; font-size:0.75rem; font-weight:600; }
+.tag-yellow { background:#78350f; color:#fcd34d; padding:2px 8px; border-radius:9999px; font-size:0.75rem; font-weight:600; }
+
+.section-title { font-size:1.25rem; font-weight:700; color:#f1f5f9; margin-bottom:1rem; }
+
+.text-profit    { color: #10b981; }
+.text-loss      { color: #ef4444; }
+.text-neutral   { color: #94a3b8; }
+.text-highlight { color: #60a5fa; }
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
