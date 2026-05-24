@@ -31,7 +31,7 @@ const TOP_STOCKS = [
 
 async function fetchQuote(symbol: string) {
   try {
-    const q = await yahooFinance.quote(symbol, {}, { validateResult: false });
+    const q: any = await yahooFinance.quote(symbol, {}, { validateResult: false });
     return {
       symbol,
       price: q.regularMarketPrice ?? 0,
@@ -83,7 +83,7 @@ export async function GET(req: Request) {
 
     if (type === "search") {
       const q = searchParams.get("q") ?? "";
-      const results = await yahooFinance.search(q);
+      const results: any = await yahooFinance.search(q);
       const indian = results.quotes?.filter((r: any) =>
         r.exchange === "NSI" || r.exchange === "BSE" || r.symbol?.endsWith(".NS") || r.symbol?.endsWith(".BO")
       ).slice(0, 8);

@@ -170,7 +170,7 @@ export default function FNOPage() {
             </div>
             <div>
               <label className="text-xs text-slate-400 mb-1 block">Lot Size (Nifty = 25)</label>
-              <input className="input-field" value={lotSize} disabled className="input-field opacity-50" />
+              <input className="input-field opacity-50" value={lotSize} disabled />
             </div>
           </div>
           {totalCost && (
